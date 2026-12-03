@@ -1,5 +1,7 @@
 # Developmental Archive
 
+![Preserving the development of research over time](../images/developmental-archive.svg)
+
 This archive preserves meaningful stages in the development of the project: originating questions, early arguments, changes in direction, corrections, research decisions, and publication milestones.
 
 The archive exists because **the developmental process is part of the research**.
