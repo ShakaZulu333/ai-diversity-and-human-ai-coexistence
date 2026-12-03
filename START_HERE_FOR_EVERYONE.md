@@ -88,7 +88,7 @@ When you hear a claim about AI, ask:
 6. What are the limitations and alternative explanations?
 7. Who could benefit, who could be harmed, and who is accountable?
 
-## 9. Where to go next
+## 9. If you would like to participate\n\nYou do not need to be a programmer or know how to edit a repository. You can begin by reading, asking questions, identifying confusing explanations, suggesting topics, or sharing sources. The [Your First Steps in the Project](FIRST_STEPS_FOR_NEWCOMERS.md) guide explains these options in ordinary language.\n\n## 10. Where to go next
 
 - [Why AI Is Not One Thing](research/WHY_AI_IS_NOT_ONE_THING.md)
 - [The AI Layers: Provider, Product, Model, Version, and Running Instance](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md)
