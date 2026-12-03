@@ -1,5 +1,7 @@
 # Research Agenda
 
+![Connected themes in the project's research agenda](../images/research-topic-map.svg)
+
 This is an evolving list of themes and questions. It is not a claim that every question has already been answered or that the project has reached a settled position.
 
 ## 1. AI diversity and system boundaries
