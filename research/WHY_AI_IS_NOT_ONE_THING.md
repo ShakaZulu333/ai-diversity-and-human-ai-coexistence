@@ -24,6 +24,18 @@ To understand an AI system, it is useful to ask:
 
 The answers can differ dramatically from one system to another.
 
+## The provider, product, model, version, and instance are different layers
+
+A useful next step is to distinguish the organization providing AI from the product people use, the model behind a response, the version or configuration of that model, and the running instance or session handling a request.
+
+For example, OpenAI is a provider, ChatGPT is a product, and GPT is a model family name used for multiple models and generations. A product can offer more than one model; the same model can serve many separate interactions; and the model or configuration available through a product can change over time.
+
+This means two people using the same product name may not necessarily be interacting with the same model version or configuration. Conversely, many separate conversations can be handled by the same underlying model without becoming one shared conversation or memory.
+
+A technical instance is not, by itself, proof of a separate conscious individual. Technical separation, information continuity, and personal identity or subjective experience are distinct questions.
+
+See [The AI Layers: Provider, Product, Model, Version, and Running Instance](AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md) for a full public-facing explanation.
+
 ## Separate systems do not automatically share a mind
 
 Two AI systems do not automatically share memories, information, intentions, or identity merely because both are called AI. Information can be passed between systems through technical integrations, shared databases, common services, or human-mediated processes. Those connections should be described specifically rather than assumed.
