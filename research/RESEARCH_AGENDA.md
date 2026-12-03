@@ -1,0 +1,72 @@
+# Research Agenda
+
+This is an evolving list of themes and questions. It is not a claim that every question has already been answered or that the project has reached a settled position.
+
+## 1. AI diversity and system boundaries
+
+- What different categories of AI systems exist?
+- How do models, products, agents, tools, and integrated services differ?
+- What does it mean for systems to be separate, connected, or dependent on shared infrastructure?
+- How should public explanations distinguish a model from the larger product or service around it?
+
+## 2. Public understanding and perception
+
+- How do people form opinions about AI?
+- What roles do news, entertainment, personal experience, education, and social media play?
+- How can public discussion acknowledge legitimate risks without treating all AI as inherently malicious?
+- How can enthusiasm be balanced with scrutiny?
+
+## 3. Benefits, harms, and accountability
+
+- Which applications have demonstrated benefits, and what evidence supports those claims?
+- What harms arise from design, deployment, or misuse?
+- Who should be accountable: developers, deployers, operators, institutions, users, or several parties?
+- What safeguards and remedies are effective in practice?
+
+## 4. Identity, memory, agency, and experience
+
+- What are the technical meanings of memory, persistence, personalization, and system identity?
+- How do those meanings differ from human memory and personal identity?
+- What definitions and evidence would be necessary to assess claims about agency, consciousness, or subjective experience?
+- How can these questions be explored without assuming conclusions in advance?
+
+## 5. AI rights, protections, and responsibilities
+
+- What is meant by “AI rights” in different philosophical, legal, and policy proposals?
+- What interests or capacities, if any, could justify protections?
+- How should uncertainty about AI experience affect ethical decisions?
+- How could protections coexist with safety requirements, human rights, and accountability?
+- What would prevent rights language from being used as a pretext for concentrating power?
+
+## 6. Human–AI coexistence and the distribution of power
+
+- Who owns, controls, and benefits from increasingly capable AI?
+- Could broad access reduce inequality, or could it deepen existing concentrations of wealth and influence?
+- What public-interest governance models deserve examination?
+- How can people retain meaningful agency when AI is embedded in institutions and daily life?
+
+## 7. Culture, stories, and public imagination
+
+- How do films such as the original *TRON* shape expectations about AI?
+- Which fictional portrayals help explain concepts, and which create misleading assumptions?
+- How can cultural analogies be used responsibly without substituting fiction for evidence?
+
+## 8. Research methods and quality
+
+- What sources support each claim?
+- Are primary sources and independent corroboration available?
+- What uncertainty, limitations, or competing interpretations should be recorded?
+- How should corrections and changes in interpretation be documented?
+
+## Suggested stages
+
+1. Build accessible explanations and a shared glossary.
+2. Collect reliable introductory and primary sources for each topic.
+3. Develop topic-specific evidence reviews.
+4. Invite critical review and record disagreements.
+5. Revise claims as evidence changes.
+6. Preserve significant milestones in the developmental archive.
+
+## Open invitation
+
+Readers may propose additional questions, identify missing perspectives, suggest sources, or challenge the framing. The agenda should grow through open inquiry rather than become a fixed list of approved conclusions.
