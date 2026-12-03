@@ -50,7 +50,8 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | Explore AI rights and concentrated power | [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md) |
 | Read the cultural analogy using *TRON* | [AI Diversity Through the Lens of TRON](research/AI_DIVERSITY_AND_TRON.md) |
 | See the questions this project intends to investigate | [Research Agenda](research/RESEARCH_AGENDA.md) |
-| Look up key terms | [Plain-Language Glossary](GLOSSARY.md) |\n| Understand the project's visual style and accessibility approach | [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md) |
+| Look up key terms | [Plain-Language Glossary](GLOSSARY.md) |
+| Understand the project's visual style and accessibility approach | [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md) |
 | Understand the project's evidence standards | [Research and Discussion Principles](RESEARCH_PRINCIPLES.md) |
 | Find credible starting sources | [Research Source Library](research/RESEARCH_SOURCE_LIBRARY.md) |
 | Examine public access and concentrated power | [AI, Public Access, and Concentrated Power](research/AI_AND_CONCENTRATED_POWER.md) |
