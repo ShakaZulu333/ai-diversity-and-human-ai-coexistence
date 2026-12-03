@@ -1,5 +1,7 @@
 # From Source to Conclusion: A Practical Research Workflow
 
+![A simple path from a question to a carefully reviewed conclusion](../images/research-path.svg)
+
 **A repeatable method for turning an AI question into a careful, reviewable research entry.**
 
 This guide connects the project's Research Source Library, AI System Profile Template, Claim and Evidence Worksheet, and Research and Discussion Principles. It is intended for contributors with or without technical training.
