@@ -24,6 +24,9 @@ Each record should identify its date, record type, context, and attribution. It 
 
 ## Index
 
+- [2 December 2026 — Research Foundation Expansion](2026-12-02_research-foundation-expansion.md)
+- [2 December 2026 — Research Workflow Added](2026-12-02_research-workflow-added.md)
+
 - [2 December 2026 — AI Rights, Human Freedom, and Concentrated Power](2026-12-02_ai-rights-and-checking-concentrated-power.md)
 
 This index will be updated as additional milestones are approved for public preservation.
