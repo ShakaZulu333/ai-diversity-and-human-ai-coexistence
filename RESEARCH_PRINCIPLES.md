@@ -1,5 +1,7 @@
 # Research and Discussion Principles
 
+![Four questions for checking evidence](images/evidence-checklist.svg)
+
 The purpose of this document is to make the project's standards visible to readers and contributors.
 
 ## 1. Label the kind of statement being made
