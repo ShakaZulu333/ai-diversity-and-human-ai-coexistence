@@ -95,6 +95,6 @@ When you hear a claim about AI, ask:
 - [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md)
 - [Research Agenda](research/RESEARCH_AGENDA.md)
 - [Plain-Language Glossary](GLOSSARY.md)
-- [Research and Discussion Principles](RESEARCH_PRINCIPLES.md)
+- [Research and Discussion Principles](RESEARCH_PRINCIPLES.md)\n- [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md)
 
 **You are welcome here whether you agree, disagree, or are still deciding what you think.**
