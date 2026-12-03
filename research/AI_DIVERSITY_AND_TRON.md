@@ -1,5 +1,7 @@
 # AI Diversity Through the Lens of TRON
 
+![A fictional digital world used as a visual analogy](../images/digital-world-analogy.svg)
+
 **A cultural analogy for explaining why digital systems should not all be treated as the same**
 
 ## Why use a science-fiction example?
