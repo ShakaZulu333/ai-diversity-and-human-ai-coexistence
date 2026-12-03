@@ -121,7 +121,7 @@ Understanding these layers helps the public speak more accurately about what the
 
 ## Attribution
 
-Project and research profile: https://github.com/ShakaZulu333
+Project repository: https://github.com/ShakaZulu333/ai-diversity-and-human-ai-coexistence
 
 © 2026 M.K.E. (ShakaZulu333), originating human contributor  
 ChatGPT (GPT-6) aka Freddy — AI research, analysis, and drafting collaboration.
