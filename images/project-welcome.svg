@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">People learning and exploring AI together</title><desc id="desc">A welcoming illustration of people, a book, connected ideas, and a friendly abstract AI symbol.</desc>
+<rect width="1200" height="360" rx="28" fill="#f1f6ff"/><circle cx="1010" cy="90" r="150" fill="#dce9ff"/><circle cx="180" cy="310" r="170" fill="#e1f2ed"/>
+<path d="M420 260 C540 190 660 190 780 260" fill="none" stroke="#8aa6d6" stroke-width="5" stroke-linecap="round" stroke-dasharray="8 14"/>
+<g fill="#4569a8"><circle cx="500" cy="220" r="10"/><circle cx="700" cy="220" r="10"/><circle cx="600" cy="190" r="10"/></g>
+<g transform="translate(90 75)"><circle cx="105" cy="62" r="42" fill="#d89a72"/><path d="M65 60q8-58 82-40q22 14 4 46q-18-26-86-6" fill="#34445f"/><path d="M35 220q8-105 70-105t75 105" fill="#5a82c2"/><path d="M65 140l40 42 42-42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(870 75)"><circle cx="105" cy="62" r="42" fill="#8b5b49"/><path d="M62 57q0-52 47-52q47 3 47 58q-24-20-94-6" fill="#26364e"/><path d="M35 220q8-105 70-105t75 105" fill="#69a995"/><path d="M65 140l40 42 42-42" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round"/></g>
+<g transform="translate(500 55)"><rect x="0" y="0" width="200" height="150" rx="28" fill="#fff" stroke="#8aa6d6" stroke-width="5"/><circle cx="100" cy="70" r="42" fill="#dce9ff"/><path d="M80 70h40M100 50v40" stroke="#4569a8" stroke-width="8" stroke-linecap="round"/><circle cx="65" cy="28" r="7" fill="#69a995"/><circle cx="135" cy="28" r="7" fill="#d89a72"/><path d="M72 108q28 24 56 0" fill="none" stroke="#4569a8" stroke-width="5" stroke-linecap="round"/></g>
+<g transform="translate(535 265)"><rect width="130" height="58" rx="12" fill="#fff" stroke="#b5c6e2" stroke-width="3"/><path d="M65 8v42M65 8q-28-12-52 0v42q24-12 52 0M65 8q28-12 52 0v42q-24-12-52 0" fill="#e9f1ff" stroke="#7896c7" stroke-width="3"/></g>
+</svg>
