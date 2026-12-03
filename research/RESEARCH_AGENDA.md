@@ -78,7 +78,7 @@ See [AI, Public Access, and Concentrated Power](AI_AND_CONCENTRATED_POWER.md).
 - What uncertainty, limitations, or competing interpretations should be recorded?
 - How should corrections and changes in interpretation be documented?
 
-Use the [Research Source Library](RESEARCH_SOURCE_LIBRARY.md), [AI System Profile Template](AI_SYSTEM_PROFILE_TEMPLATE.md), and [Claim and Evidence Worksheet](CLAIM_EVIDENCE_WORKSHEET.md) as practical research tools.
+Use the [Research Source Library](RESEARCH_SOURCE_LIBRARY.md), [AI System Profile Template](AI_SYSTEM_PROFILE_TEMPLATE.md), [Claim and Evidence Worksheet](CLAIM_EVIDENCE_WORKSHEET.md), and [From Source to Conclusion workflow](FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) as practical research tools.
 
 ## Suggested stages
 
