@@ -1,5 +1,7 @@
 # Research Source Library
 
+![Four questions for checking evidence](../images/evidence-checklist.svg)
+
 **A curated starting point for research into AI diversity, public understanding, benefits and harms, governance, access, and market power.**
 
 This is a starting bibliography, not a claim that every source has been exhaustively reviewed or that the project endorses every conclusion in it. Prefer original documents over summaries. Check dates, methods, scope, and limitations before relying on a source.
