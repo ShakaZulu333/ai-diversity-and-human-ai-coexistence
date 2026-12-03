@@ -1,5 +1,7 @@
 # AI System Profile — Research Template
 
+![A practical toolkit for careful research](../images/research-toolkit.svg)
+
 Use this template to examine a particular AI model, product, service, or integrated system. Duplicate it for each case study. Replace prompts with sourced information and mark unknown details as unknown.
 
 ## 1. Identification
