@@ -30,5 +30,6 @@ Each record should identify its date, record type, context, and attribution. It 
 - [2 December 2026 — Research Workflow Added](2026-12-02_research-workflow-added.md)
 
 - [2 December 2026 — AI Rights, Human Freedom, and Concentrated Power](2026-12-02_ai-rights-and-checking-concentrated-power.md)
+- [3 December 2026 — Practical Human–AI Collaboration](2026-12-03_practical-human-ai-collaboration.md)
 
 This index will be updated as additional milestones are approved for public preservation.
