@@ -1,5 +1,7 @@
 # Claim and Evidence Worksheet
 
+![A practical toolkit for careful research](../images/research-toolkit.svg)
+
 Use this worksheet before publishing a factual or consequential claim about AI. Its purpose is to make reasoning inspectable and reduce accidental overstatement.
 
 ## 1. The claim
