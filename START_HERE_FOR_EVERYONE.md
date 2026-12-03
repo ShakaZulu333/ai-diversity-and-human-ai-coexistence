@@ -1,5 +1,7 @@
 # Start Here for Everyone
 
+![People learning and exploring AI together](images/project-welcome.svg)
+
 Welcome. This page is for anyone curious about artificial intelligence—whether you use AI every day, have never tried it, feel optimistic, feel concerned, or are simply trying to understand what all the discussion is about.
 
 You do not need programming knowledge or a technical background.
@@ -9,6 +11,8 @@ You do not need programming knowledge or a technical background.
 Artificial intelligence (AI) is a broad name for computer systems designed to perform tasks that people often associate with abilities such as recognizing patterns, understanding or generating language, making predictions, planning, or helping with decisions.
 
 The term covers many different technologies. A language assistant, an image-recognition system, a recommendation engine, a medical-imaging tool, and a robot may all be described as AI, but they are not the same kind of system and do not necessarily work in the same way.
+
+![Different kinds of AI systems](images/ai-diversity-map.svg)
 
 ## 2. AI is not one single thing
 
@@ -25,6 +29,8 @@ AI systems can differ in:
 Separate AI systems do not automatically share information, memories, intentions, or a collective mind. Connections between systems require actual technical mechanisms, such as shared services, data pipelines, tools, or integrations.
 
 ## 3. The same AI product may not always mean the same model
+
+![The five layers behind an AI interaction](images/ai-layers-guide.svg)
 
 There is another important distinction. A provider or developer may offer several AI products; a product may give access to different models; a model may have multiple versions; and one model can handle many separate user conversations or running requests.
 
