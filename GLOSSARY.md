@@ -1,5 +1,10 @@
 # Plain-Language Glossary
 
+![Different kinds of AI systems](images/ai-diversity-map.svg)
+
+**A friendly reference for understanding the words used throughout this project.**
+
+
 This glossary is introductory. Technical meanings can vary by field and context; definitions should be refined when a research topic requires greater precision.
 
 - **AI (artificial intelligence):** A broad term for computer systems designed to perform tasks commonly associated with abilities such as language processing, pattern recognition, prediction, planning, or decision support.
