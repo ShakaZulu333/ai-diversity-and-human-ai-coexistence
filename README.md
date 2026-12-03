@@ -58,7 +58,7 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | Profile a specific AI system | [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md) |
 | Evaluate a claim before publishing | [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md) |
 | Follow a repeatable research process | [From Source to Conclusion](research/FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) |
-| Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
+| Download files more safely | [Download Safety Guide](DOWNLOAD_SAFETY.md) |\n| Report a security concern | [Security Policy](SECURITY.md) |\n| Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
 | Follow how the project develops | [Developmental Archive](developmental-archive/README.md) |
 
 ## A practical example of human–AI collaboration
@@ -94,7 +94,7 @@ Readers are welcome to question claims, identify errors, propose sources, disagr
 
 See [Contributing](CONTRIBUTING.md) before submitting material.
 
-## Visual identity and accessibility
+## Security and safer downloads\n\nPlease read the [Download Safety Guide](DOWNLOAD_SAFETY.md) before opening downloaded files. GitHub hosting is not a guarantee that every file has been independently security-certified. If you identify a possible security issue, follow the private reporting instructions in [SECURITY.md](SECURITY.md).\n\n## Visual identity and accessibility
 
 The repository follows a shared [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md), covering its colours, illustrations, page layouts, and accessibility practices.
 
