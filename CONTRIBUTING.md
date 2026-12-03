@@ -9,7 +9,7 @@ Thank you for considering a contribution. This project is intended to remain ope
 
 You do not need to be a programmer or AI specialist to contribute.
 
-## Ways to participate
+## Start with the simplest option\n\nYou do not need to edit files, write code, or know GitHub terminology to begin. You can read, ask a question, identify something unclear, suggest a source, or explain what you think deserves attention. See [Your First Steps in the Project](FIRST_STEPS_FOR_NEWCOMERS.md) for a plain-language introduction to participation and common GitHub terms.\n\n## Ways to participate
 
 - Suggest a question for the research agenda.
 - Recommend a credible source or identify a missing citation.
