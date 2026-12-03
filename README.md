@@ -61,6 +61,10 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
 | Follow how the project develops | [Developmental Archive](developmental-archive/README.md) |
 
+## A practical example of human–AI collaboration
+
+Our own repository development offers a concrete example of AI assistance helping an individual turn ideas into organized, accessible public research. The [case study](research/PRACTICAL_BENEFITS_OF_HUMAN_AI_COLLABORATION.md) documents the human contribution, AI assistance, practical benefits, oversight, limitations, and lessons that others may adapt. It is an example to examine—not a controlled experiment or a claim that AI is infallible.
+
 ## Research tools and source library
 
 The project now includes a [practical research workflow](research/FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) connecting its evidence tools. It also includes an [annotated Research Source Library](research/RESEARCH_SOURCE_LIBRARY.md), an [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md), and a [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md). These are intended to help contributors identify the specific system being discussed, trace claims to original evidence, and record uncertainty. The [AI, Public Access, and Concentrated Power](research/AI_AND_CONCENTRATED_POWER.md) framework examines both the potential for AI to broaden public access to knowledge and the risks created by concentrated ownership or control.
