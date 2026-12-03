@@ -1,5 +1,7 @@
 # Project Roadmap
 
+![The project's evolving research journey](images/project-development-roadmap.svg)
+
 This roadmap describes intended development. It is not a promise that every item will be completed on a particular date.
 
 ## Phase 1 — Public foundation
