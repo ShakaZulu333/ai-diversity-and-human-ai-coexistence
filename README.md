@@ -48,8 +48,16 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | See the questions this project intends to investigate | [Research Agenda](research/RESEARCH_AGENDA.md) |
 | Look up key terms | [Plain-Language Glossary](GLOSSARY.md) |
 | Understand the project's evidence standards | [Research and Discussion Principles](RESEARCH_PRINCIPLES.md) |
+| Find credible starting sources | [Research Source Library](research/RESEARCH_SOURCE_LIBRARY.md) |
+| Examine public access and concentrated power | [AI, Public Access, and Concentrated Power](research/AI_AND_CONCENTRATED_POWER.md) |
+| Profile a specific AI system | [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md) |
+| Evaluate a claim before publishing | [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md) |
 | Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
 | Follow how the project develops | [Developmental Archive](developmental-archive/README.md) |
+
+## Research tools and source library
+
+The project now includes an [annotated Research Source Library](research/RESEARCH_SOURCE_LIBRARY.md), an [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md), and a [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md). These are intended to help contributors identify the specific system being discussed, trace claims to original evidence, and record uncertainty. The [AI, Public Access, and Concentrated Power](research/AI_AND_CONCENTRATED_POWER.md) framework examines both the potential for AI to broaden public access to knowledge and the risks created by concentrated ownership or control.
 
 ## A balanced starting point
 
