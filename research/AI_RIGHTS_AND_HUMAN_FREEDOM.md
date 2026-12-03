@@ -1,5 +1,7 @@
 # AI Rights and Human Freedom
 
+![AI protections and human rights in the same discussion](../images/rights-and-human-freedom.svg)
+
 **Why questions about AI protections may also raise questions about human power, accountability, and freedom**
 
 ## 1. The originating argument
