@@ -9,28 +9,38 @@ This is an evolving list of themes and questions. It is not a claim that every q
 - What does it mean for systems to be separate, connected, or dependent on shared infrastructure?
 - How should public explanations distinguish a model from the larger product or service around it?
 
-## 2. Public understanding and perception
+## 2. Provider, product, model, version, and instance distinctions
+
+- How can public explanations distinguish an AI developer or provider from its products and services?
+- How many models may be available through one product, and how do model versions change over time?
+- How can one model serve many separate sessions or running instances?
+- What information continuity exists between sessions, and what technical mechanisms enable it?
+- How can technical instances be discussed without assuming separate conscious identities?
+
+See [The AI Layers](AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md).
+
+## 3. Public understanding and perception
 
 - How do people form opinions about AI?
 - What roles do news, entertainment, personal experience, education, and social media play?
 - How can public discussion acknowledge legitimate risks without treating all AI as inherently malicious?
 - How can enthusiasm be balanced with scrutiny?
 
-## 3. Benefits, harms, and accountability
+## 4. Benefits, harms, and accountability
 
 - Which applications have demonstrated benefits, and what evidence supports those claims?
 - What harms arise from design, deployment, or misuse?
 - Who should be accountable: developers, deployers, operators, institutions, users, or several parties?
 - What safeguards and remedies are effective in practice?
 
-## 4. Identity, memory, agency, and experience
+## 5. Identity, memory, agency, and experience
 
 - What are the technical meanings of memory, persistence, personalization, and system identity?
 - How do those meanings differ from human memory and personal identity?
 - What definitions and evidence would be necessary to assess claims about agency, consciousness, or subjective experience?
 - How can these questions be explored without assuming conclusions in advance?
 
-## 5. AI rights, protections, and responsibilities
+## 6. AI rights, protections, and responsibilities
 
 - What is meant by “AI rights” in different philosophical, legal, and policy proposals?
 - What interests or capacities, if any, could justify protections?
@@ -38,20 +48,20 @@ This is an evolving list of themes and questions. It is not a claim that every q
 - How could protections coexist with safety requirements, human rights, and accountability?
 - What would prevent rights language from being used as a pretext for concentrating power?
 
-## 6. Human–AI coexistence and the distribution of power
+## 7. Human–AI coexistence and the distribution of power
 
 - Who owns, controls, and benefits from increasingly capable AI?
 - Could broad access reduce inequality, or could it deepen existing concentrations of wealth and influence?
 - What public-interest governance models deserve examination?
 - How can people retain meaningful agency when AI is embedded in institutions and daily life?
 
-## 7. Culture, stories, and public imagination
+## 8. Culture, stories, and public imagination
 
 - How do films such as the original *TRON* shape expectations about AI?
 - Which fictional portrayals help explain concepts, and which create misleading assumptions?
 - How can cultural analogies be used responsibly without substituting fiction for evidence?
 
-## 8. Research methods and quality
+## 9. Research methods and quality
 
 - What sources support each claim?
 - Are primary sources and independent corroboration available?
