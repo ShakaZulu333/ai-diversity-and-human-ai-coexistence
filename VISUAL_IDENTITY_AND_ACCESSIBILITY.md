@@ -98,6 +98,40 @@ Do not use imagery to imply that present-day AI is conscious, that all AI system
 
 This repository uses standard Markdown and SVG files. GitHub displays these directly, but does not apply a custom site-wide stylesheet to ordinary repository documents. Therefore, consistency is maintained through shared illustration assets, colours, heading conventions, page structure, and writing style—not by promising a website theme that GitHub does not provide.
 
+## Shared illustration library
+
+Use these existing assets before creating a new image. Each should be embedded with descriptive Markdown alt text and placed near the section it explains.
+
+| Illustration | Intended use |
+|---|---|
+| `images/project-welcome.svg` | Welcoming project introductions |
+| `images/ai-diversity-map.svg` | Explaining the variety of AI systems |
+| `images/ai-layers-guide.svg` | Provider, product, model, version, and instance distinctions |
+| `images/research-path.svg` | The research process from question to conclusion |
+| `images/research-toolkit.svg` | The system profile, claim worksheet, source library, and workflow as connected tools |
+| `images/evidence-checklist.svg` | Evaluating sources and evidence |
+| `images/power-and-access-map.svg` | AI infrastructure, ownership, access, and governance |
+| `images/rights-and-human-freedom.svg` | AI protections and human rights as connected questions |
+| `images/research-topic-map.svg` | The project's connected research themes |
+| `images/project-development-roadmap.svg` | Planned project development |
+| `images/developmental-archive.svg` | Preserving questions, drafts, reviews, revisions, and milestones |
+| `images/digital-world-analogy.svg` | The fictional TRON analogy; clearly distinguish fiction from evidence |
+
+Avoid adding a decorative image merely to fill space. A relevant diagram is better than a repeated banner.
+
+## Consistent section presentation
+
+For public-facing explanatory pages, prefer this pattern when appropriate:
+
+- A clear, descriptive title in sentence case.
+- A short bold subtitle explaining the page's purpose.
+- A relevant illustration with meaningful alt text.
+- An opening paragraph that tells readers why the topic matters.
+- Numbered major sections when the page is a step-by-step guide; otherwise use descriptive, unnumbered headings.
+- A short “Where to go next” or “Related reading” section when it helps navigation.
+
+Keep templates and worksheets task-focused. Their prompts and fields should remain easy to copy and complete.
+
 ## Maintenance
 
 When adding a new visual:
