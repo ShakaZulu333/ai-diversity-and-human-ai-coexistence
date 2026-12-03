@@ -89,6 +89,10 @@ Readers are welcome to question claims, identify errors, propose sources, disagr
 
 See [Contributing](CONTRIBUTING.md) before submitting material.
 
+## Visual identity and accessibility
+
+The repository follows a shared [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md), covering its colours, illustrations, page layouts, and accessibility practices.
+
 ## Attribution and licensing
 
 Unless a file says otherwise, original repository material is intended to be shared under the **Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0)** license. Third-party materials remain subject to their own copyright, terms, and licenses. See [LICENSE](LICENSE).
