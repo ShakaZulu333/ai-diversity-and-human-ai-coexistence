@@ -32,4 +32,4 @@ Each record should identify its date, record type, context, and attribution. It 
 - [2 December 2026 — AI Rights, Human Freedom, and Concentrated Power](2026-12-02_ai-rights-and-checking-concentrated-power.md)
 - [3 December 2026 — Practical Human–AI Collaboration](2026-12-03_practical-human-ai-collaboration.md)
 
-- [3 December 2026 — Accessible Participation and a Welcoming Research Environment](2026-12-03_accessible-participation-principle.md)\n\nThis index will be updated as additional milestones are approved for public preservation.
+- [3 December 2026 — Accessible Participation and a Welcoming Research Environment](2026-12-03_accessible-participation-principle.md)\n\n- [3 December 2026 — Practical First Steps for Newcomers](2026-12-03_first-steps-for-newcomers.md)\n\nThis index will be updated as additional milestones are approved for public preservation.
