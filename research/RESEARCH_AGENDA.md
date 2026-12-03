@@ -61,12 +61,24 @@ See [The AI Layers](AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md).
 - Which fictional portrayals help explain concepts, and which create misleading assumptions?
 - How can cultural analogies be used responsibly without substituting fiction for evidence?
 
-## 9. Research methods and quality
+## 9. Public access, competition, and concentrated power
+
+- Who controls key inputs such as chips, compute, cloud infrastructure, data, distribution, and capital?
+- What forms of broad and affordable access help ordinary people benefit from AI?
+- How do open models, local deployment, interoperability, and portability affect user choice and independence?
+- What evidence distinguishes market concentration from exclusionary conduct or abuse?
+- How might AI protections relate to human rights, privacy, accountability, and the distribution of power?
+
+See [AI, Public Access, and Concentrated Power](AI_AND_CONCENTRATED_POWER.md).
+
+## 10. Research methods and quality
 
 - What sources support each claim?
 - Are primary sources and independent corroboration available?
 - What uncertainty, limitations, or competing interpretations should be recorded?
 - How should corrections and changes in interpretation be documented?
+
+Use the [Research Source Library](RESEARCH_SOURCE_LIBRARY.md), [AI System Profile Template](AI_SYSTEM_PROFILE_TEMPLATE.md), and [Claim and Evidence Worksheet](CLAIM_EVIDENCE_WORKSHEET.md) as practical research tools.
 
 ## Suggested stages
 
