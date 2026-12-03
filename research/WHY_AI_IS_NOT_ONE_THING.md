@@ -1,5 +1,7 @@
 # Why AI Is Not One Thing
 
+![Different kinds of AI systems](../images/ai-diversity-map.svg)
+
 **A plain-language introduction to the diversity of artificial intelligence**
 
 ## The problem with treating AI as a single entity
