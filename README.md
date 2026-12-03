@@ -1,5 +1,7 @@
 # AI Diversity, Public Understanding & Human–AI Coexistence
 
+![People learning and exploring AI together](images/project-welcome.svg)
+
 **An open, growing research and public-learning space about the diversity of AI, the choices that shape it, and the future humans and AI may share.**
 
 > **AI literacy should be accessible to everyone—not just the technically educated.**
@@ -19,6 +21,8 @@ This is a personal, future-oriented argument and a research position—not an es
 ---
 
 ## New to AI? Start here
+
+![A map showing different kinds of AI systems](images/ai-diversity-map.svg)
 
 You do not need a technical background to take part. Begin with the plain-language guide:
 
