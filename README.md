@@ -45,7 +45,7 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | If you want to… | Start here |
 |---|---|
 | Learn the basics without technical jargon | [Start Here for Everyone](START_HERE_FOR_EVERYONE.md) |
-| Understand how newcomers are welcomed and supported | [Accessible Participation](ACCESSIBLE_PARTICIPATION.md) |
+| Understand how newcomers are welcomed and supported | [Accessible Participation](ACCESSIBLE_PARTICIPATION.md) |\n| Find simple ways to get involved, even without technical experience | [Your First Steps in the Project](FIRST_STEPS_FOR_NEWCOMERS.md) |
 | Understand why AI is not one thing | [Why AI Is Not One Thing](research/WHY_AI_IS_NOT_ONE_THING.md) |
 | Understand the difference between a provider, product, model, version, and running instance | [The AI Layers](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md) |
 | Explore AI rights and concentrated power | [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md) |
