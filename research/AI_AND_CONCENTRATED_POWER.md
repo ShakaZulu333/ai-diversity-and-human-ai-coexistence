@@ -1,5 +1,7 @@
 # AI, Public Access, and Concentrated Power
 
+![The connected stages of AI development, access, and governance](../images/power-and-access-map.svg)
+
 **A research framework for examining who develops AI, who controls its infrastructure, who can use it, and who benefits.**
 
 ## 1. The central public-interest question
