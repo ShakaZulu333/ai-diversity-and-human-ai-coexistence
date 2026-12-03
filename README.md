@@ -42,6 +42,7 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 |---|---|
 | Learn the basics without technical jargon | [Start Here for Everyone](START_HERE_FOR_EVERYONE.md) |
 | Understand why AI is not one thing | [Why AI Is Not One Thing](research/WHY_AI_IS_NOT_ONE_THING.md) |
+| Understand the difference between a provider, product, model, version, and running instance | [The AI Layers](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md) |
 | Explore AI rights and concentrated power | [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md) |
 | Read the cultural analogy using *TRON* | [AI Diversity Through the Lens of TRON](research/AI_DIVERSITY_AND_TRON.md) |
 | See the questions this project intends to investigate | [Research Agenda](research/RESEARCH_AGENDA.md) |
