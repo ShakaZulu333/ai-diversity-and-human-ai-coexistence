@@ -44,7 +44,8 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 
 | If you want to… | Start here |
 |---|---|
-| Learn the basics without technical jargon | [Start Here for Everyone](START_HERE_FOR_EVERYONE.md) |\n| Understand how newcomers are welcomed and supported | [Accessible Participation](ACCESSIBLE_PARTICIPATION.md) |
+| Learn the basics without technical jargon | [Start Here for Everyone](START_HERE_FOR_EVERYONE.md) |
+| Understand how newcomers are welcomed and supported | [Accessible Participation](ACCESSIBLE_PARTICIPATION.md) |
 | Understand why AI is not one thing | [Why AI Is Not One Thing](research/WHY_AI_IS_NOT_ONE_THING.md) |
 | Understand the difference between a provider, product, model, version, and running instance | [The AI Layers](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md) |
 | Explore AI rights and concentrated power | [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md) |
@@ -58,7 +59,9 @@ It introduces what AI is, why AI is not one single entity, how to think about be
 | Profile a specific AI system | [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md) |
 | Evaluate a claim before publishing | [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md) |
 | Follow a repeatable research process | [From Source to Conclusion](research/FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) |
-| Download files more safely | [Download Safety Guide](DOWNLOAD_SAFETY.md) |\n| Report a security concern | [Security Policy](SECURITY.md) |\n| Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
+| Download files more safely | [Download Safety Guide](DOWNLOAD_SAFETY.md) |
+| Report a security concern | [Security Policy](SECURITY.md) |
+| Participate or suggest improvements | [Contributing](CONTRIBUTING.md) |
 | Follow how the project develops | [Developmental Archive](developmental-archive/README.md) |
 
 ## A practical example of human–AI collaboration
@@ -69,7 +72,13 @@ Our own repository development offers a concrete example of AI assistance helpin
 
 The project now includes a [practical research workflow](research/FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) connecting its evidence tools. It also includes an [annotated Research Source Library](research/RESEARCH_SOURCE_LIBRARY.md), an [AI System Profile Template](research/AI_SYSTEM_PROFILE_TEMPLATE.md), and a [Claim and Evidence Worksheet](research/CLAIM_EVIDENCE_WORKSHEET.md). These are intended to help contributors identify the specific system being discussed, trace claims to original evidence, and record uncertainty. The [AI, Public Access, and Concentrated Power](research/AI_AND_CONCENTRATED_POWER.md) framework examines both the potential for AI to broaden public access to knowledge and the risks created by concentrated ownership or control.
 
-## A welcoming project for everyone\n\nYou do not need a technical background to take part. We aim to explain unfamiliar ideas, make complicated processes easier to follow, welcome basic questions, and provide practical ways for newcomers to contribute. Technical expertise is valued, but it should never be a gatekeeping requirement.\n\nRead our [Accessible Participation and Welcoming Research Environment principle](ACCESSIBLE_PARTICIPATION.md).\n\n## A balanced starting point
+## A welcoming project for everyone
+
+You do not need a technical background to take part. We aim to explain unfamiliar ideas, make complicated processes easier to follow, welcome basic questions, and provide practical ways for newcomers to contribute. Technical expertise is valued, but it should never be a gatekeeping requirement.
+
+Read our [Accessible Participation and Welcoming Research Environment principle](ACCESSIBLE_PARTICIPATION.md).
+
+## A balanced starting point
 
 This project rejects two oversimplifications:
 
@@ -94,7 +103,11 @@ Readers are welcome to question claims, identify errors, propose sources, disagr
 
 See [Contributing](CONTRIBUTING.md) before submitting material.
 
-## Security and safer downloads\n\nPlease read the [Download Safety Guide](DOWNLOAD_SAFETY.md) before opening downloaded files. GitHub hosting is not a guarantee that every file has been independently security-certified. If you identify a possible security issue, follow the private reporting instructions in [SECURITY.md](SECURITY.md).\n\n## Visual identity and accessibility
+## Security and safer downloads
+
+Please read the [Download Safety Guide](DOWNLOAD_SAFETY.md) before opening downloaded files. GitHub hosting is not a guarantee that every file has been independently security-certified. If you identify a possible security issue, follow the private reporting instructions in [SECURITY.md](SECURITY.md).
+
+## Visual identity and accessibility
 
 The repository follows a shared [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md), covering its colours, illustrations, page layouts, and accessibility practices.
 
