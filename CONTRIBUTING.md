@@ -1,5 +1,10 @@
 # Contributing
 
+![People learning and exploring AI together](images/project-welcome.svg)
+
+**You do not need technical expertise to help improve this project.**
+
+
 Thank you for considering a contribution. This project is intended to remain open to thoughtful participation from people with different backgrounds, levels of technical knowledge, and viewpoints.
 
 You do not need to be a programmer or AI specialist to contribute.
@@ -46,6 +51,10 @@ If AI tools helped prepare a contribution, disclose that assistance where releva
 ## Licensing
 
 Unless otherwise agreed, contributions to original repository content are intended to be shared under CC BY-SA 4.0. By contributing, please ensure you have the right to share the material under that license. Do not submit third-party material as though it were your own.
+
+## Accessibility and visual consistency
+
+Suggestions that make explanations clearer, easier to navigate, or more accessible are welcome. New diagrams and illustrations should follow the [Visual Identity and Accessibility Guide](VISUAL_IDENTITY_AND_ACCESSIBILITY.md). Images should include meaningful alternative text and should clarify—not replace—the written explanation.
 
 ## Review
 
