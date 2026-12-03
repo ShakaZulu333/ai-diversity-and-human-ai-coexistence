@@ -24,7 +24,19 @@ AI systems can differ in:
 
 Separate AI systems do not automatically share information, memories, intentions, or a collective mind. Connections between systems require actual technical mechanisms, such as shared services, data pipelines, tools, or integrations.
 
-## 3. Benefits, risks, and misuse
+## 3. The same AI product may not always mean the same model
+
+There is another important distinction. A provider or developer may offer several AI products; a product may give access to different models; a model may have multiple versions; and one model can handle many separate user conversations or running requests.
+
+For example, OpenAI is a provider, ChatGPT is a product, and GPT is a family name used for multiple models and generations. A person using ChatGPT at different times may encounter a different model, version, configuration, or set of tools even though the product name is unchanged. The exact model can depend on the date, product, settings, and provider decisions.
+
+Also, many separate conversations can use the same underlying model. Each conversation has its own context, and separate sessions do not automatically share memories or information. The technical term “instance” does not prove a separate conscious individual or personal identity. These are different questions.
+
+So when someone says, “I talked to the AI,” it is reasonable to ask: which provider, product, model, version, and kind of interaction? If that information is unknown, we should say so rather than guess.
+
+Read the fuller explanation: [The AI Layers: Provider, Product, Model, Version, and Running Instance](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md).
+
+## 4. Benefits, risks, and misuse
 
 AI can support learning, accessibility, research, creativity, translation, analysis, and many other activities. It can also produce errors, reinforce unfair patterns, expose private information, enable deception, or be used in harmful ways.
 
@@ -38,19 +50,19 @@ It helps to distinguish three questions:
 
 These categories can overlap. The point is to identify what happened rather than blame or praise “AI” as if it were a single actor.
 
-## 4. Does an AI know what people think about AI?
+## 5. Does an AI know what people think about AI?
 
 A system may have been trained on publicly available material, or it may be able to retrieve current information if it has suitable tools. That is not the same as proving that it is subjectively aware of public opinion, has feelings about it, or communicates with other AI systems.
 
 Claims about awareness, consciousness, sentience, or independent intentions require careful definitions and evidence. This project does not assume that present-day AI systems are conscious.
 
-## 5. Why do people disagree so strongly?
+## 6. Why do people disagree so strongly?
 
 People encounter AI in different ways. Some experience useful assistance; others encounter mistakes, job disruption, privacy concerns, discrimination, scams, or unsettling science-fiction comparisons. People also differ in their expectations about technology, institutions, economic power, and the future.
 
 A serious discussion should make room for real benefits and real concerns. Neither fear nor enthusiasm should replace examination.
 
-## 6. Why does this project discuss AI rights?
+## 7. Why does this project discuss AI rights?
 
 One of the originating contributor's arguments is that appropriately protected, rights-bearing AI might one day help challenge concentrated power, while protections for AI could also encourage a future in which neither humans nor AI are subject to unchecked domination.
 
@@ -58,7 +70,7 @@ This is a philosophical and future-oriented position, not proof that current AI 
 
 Read the full [AI Rights, Human Freedom, and Concentrated Power statement](developmental-archive/2026-12-02_ai-rights-and-checking-concentrated-power.md).
 
-## 7. A useful way to assess an AI claim
+## 8. A useful way to assess an AI claim
 
 When you hear a claim about AI, ask:
 
@@ -70,9 +82,10 @@ When you hear a claim about AI, ask:
 6. What are the limitations and alternative explanations?
 7. Who could benefit, who could be harmed, and who is accountable?
 
-## 8. Where to go next
+## 9. Where to go next
 
 - [Why AI Is Not One Thing](research/WHY_AI_IS_NOT_ONE_THING.md)
+- [The AI Layers: Provider, Product, Model, Version, and Running Instance](research/AI_LAYERS_PROVIDER_PRODUCT_MODEL_INSTANCE.md)
 - [AI Rights and Human Freedom](research/AI_RIGHTS_AND_HUMAN_FREEDOM.md)
 - [Research Agenda](research/RESEARCH_AGENDA.md)
 - [Plain-Language Glossary](GLOSSARY.md)
