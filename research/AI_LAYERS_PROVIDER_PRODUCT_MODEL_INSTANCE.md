@@ -1,5 +1,7 @@
 # The AI Layers: Provider, Product, Model, Version, and Running Instance
 
+![Five layers to identify when discussing AI](../images/ai-layers-guide.svg)
+
 **A plain-language guide to a distinction that matters whenever someone says, “I talked to the AI.”**
 
 ## The important distinction
