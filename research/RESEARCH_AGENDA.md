@@ -89,6 +89,17 @@ See [A Practical Example of the Benefits of Human–AI Collaboration](PRACTICAL_
 
 Use the [Research Source Library](RESEARCH_SOURCE_LIBRARY.md), [AI System Profile Template](AI_SYSTEM_PROFILE_TEMPLATE.md), [Claim and Evidence Worksheet](CLAIM_EVIDENCE_WORKSHEET.md), and [From Source to Conclusion workflow](FROM_SOURCE_TO_CONCLUSION_WORKFLOW.md) as practical research tools.
 
+## 11. Accessible participation and public learning
+
+- Which parts of the project are difficult for people without technical backgrounds to understand or use?
+- Do introductions explain the purpose of a task before giving instructions?
+- Are technical terms explained in ordinary language and supported by useful examples?
+- Can a newcomer contribute a question, observation, source, or criticism without first learning specialist tools?
+- What feedback from first-time readers would show that the project is becoming more welcoming?
+- How can accessibility be improved without sacrificing accuracy, nuance, or evidence standards?
+
+See [Accessible Participation and a Welcoming Research Environment](../ACCESSIBLE_PARTICIPATION.md).
+
 ## Suggested stages
 
 1. Build accessible explanations and a shared glossary.
