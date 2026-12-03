@@ -75,6 +75,13 @@ See [AI, Public Access, and Concentrated Power](AI_AND_CONCENTRATED_POWER.md).
 
 ## 10. Research methods and quality
 
+- How can practical examples of human–AI collaboration be documented and independently evaluated?
+- Which tasks become more accessible through AI assistance, and what human review is needed?
+- How can public sharing of methods help others conduct independent research?
+
+See [A Practical Example of the Benefits of Human–AI Collaboration](PRACTICAL_BENEFITS_OF_HUMAN_AI_COLLABORATION.md).
+
+
 - What sources support each claim?
 - Are primary sources and independent corroboration available?
 - What uncertainty, limitations, or competing interpretations should be recorded?
